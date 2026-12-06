@@ -73,6 +73,3 @@ Contributions are welcome. Please open an issue or submit a pull request with a 
 
 MIT — see the `LICENSE` file for details.
 
----
-
-If you'd like, I can add badges (build/preview/license), examples/screenshots, or a short GIF showing the editor — tell me which and I'll update the README again.
